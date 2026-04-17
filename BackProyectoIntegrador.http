@@ -1,0 +1,6 @@
+@BackProyectoIntegrador_HostAddress = http://localhost:5202
+
+GET {{BackProyectoIntegrador_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
